@@ -1,86 +1,124 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vicente%20Rivas%20Monferrer&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20Founder%20%40VRLabs%20%7C%20Building%20Useful%20AI&descAlignY=51)
+# Vicente José Rivas Monferrer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=RAG+Systems+%7C+LLMs+%7C+Full+Stack+Apps;VRLabs+%7C+Strata+%7C+Osyris;Open+to+AI+Engineering+Roles)](https://git.io/typing-svg)
+**Early-Stage AI Researcher · Software Engineer**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://www.vicenterivasmonferrer.dev)
-[![VRLabs](https://img.shields.io/badge/VRLabs-FF6B00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRleHQgeD0iMyIgeT0iMTgiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJzZXJpZiI+VlI8L3RleHQ+PC9zdmc+&logoColor=white)](https://vrlabs.es)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vicente-rivas-monferrer)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vicenterivasmonferrer12@gmail.com)
+LLMs · Multi-Agent Systems · Case-Based Reasoning · Agent Harness Engineering
+
+*Investigating intelligent systems. Engineering reliable software.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-262626?style=flat-square&logo=firefox&logoColor=A3E635)](https://www.vicenterivasmonferrer.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vicente-rivas-monferrer)
+[![Email](https://img.shields.io/badge/Email-262626?style=flat-square&logo=gmail&logoColor=A3E635)](mailto:vicenterivasmonferrer12@gmail.com)
+[![Location](https://img.shields.io/badge/Valencia-Spain-262626?style=flat-square)](https://www.upv.es/)
 
 </div>
 
 ---
 
-### About Me
+## About me
 
-I'm an AI Engineer building systems that solve real problems. I run **VRLabs** (vrlabs.es), a software studio where I design and ship AI-powered products -- from RAG chatbots for companies that can't use public AI, to research tools and full-stack platforms.
+I'm an early-stage researcher and software engineer specializing in applied artificial intelligence. I hold a BSc in Interactive Technologies from the Universitat Politècnica de València (UPV) and am currently pursuing an MSc in Audiovisual Technologies at UPV.
 
-I'm also a 4th-year **GTI student at UPV Gandia** and co-founder of **Zyndra**, an assistive robotics startup. National Champion of **Telefonica Lideres Digitales Universitarios 2024**.
+I work as a research technician at **ITI (Instituto Tecnológico de Informática)**, within the Applied Optimization Systems group, contributing to **AGI-COOP**, a research project focused on AI-assisted surgical scheduling and waiting-list management.
 
----
+My interests lie at the intersection of AI research and software engineering: designing intelligent architectures, investigating their behavior through controlled experiments, and translating research findings into reliable systems. I intend to pursue a PhD in Computer Science.
 
-### VRLabs
+## Research interests
 
-**vrlabs.es** -- Private AI and software studio based in Valencia.
+| Research area | Focus |
+| --- | --- |
+| Large Language Models (LLMs) | Reasoning, model behavior and systematic evaluation |
+| Multi-Agent Systems (MAS) | Coordination, orchestration and architectural trade-offs |
+| Case-Based Reasoning (CBR) | Retrieval, reuse and adaptation of previous cases |
+| Retrieval-Augmented Generation (RAG) | Knowledge grounding, retrieval quality and response evaluation |
+| Agent Harness Engineering | Tool integration, persistent context, control mechanisms and evaluation |
+| AI in Education | Formative feedback and AI-assisted learning |
 
-- Building **RAG chatbots** for companies that can't upload data to ChatGPT
-- **MVPs** delivered in 4 weeks with transparent pricing
-- **Honest audits** -- no sales pitch, just a diagnosis and a one-page plan
+My intended research direction explores how multi-agent architectures and case-based reasoning can support AI-generated educational feedback. I am particularly interested in comparing these approaches against simpler baselines under controlled conditions, measuring quality, latency and computational cost rather than assuming that additional architectural complexity improves performance.
 
----
+## Research & academic experience
 
-### Featured Projects
+| Period | Institution / Project | Role or contribution |
+| --- | --- | --- |
+| Oct 2026 – Present | [ITI](https://www.iti.es/) · AGI-COOP | Research Technician — applied AI for healthcare scheduling |
+| 2026 – Present | [Universitat Politècnica de València](https://www.upv.es/) | MSc in Audiovisual Technologies |
+| 2022 – 2026 | Universitat Politècnica de València | BSc in Interactive Technologies |
 
-| Project | What it does | Stack |
-|---------|-------------|-------|
-| **[VRLabs](https://vrlabs.es)** | Software studio site -- AI services, packs, pricing | Next.js 15, React 19, TypeScript |
-| **[Osyris-Web](https://gruposcoutosyris.es)** | Scout management platform serving 100+ families daily. Reduced admin work by 80% | Next.js, React, Express, PostgreSQL |
-| **[Strata-MCP](https://github.com/vjrivmon/strata-mcp)** | Academic research engine as MCP server -- paper analysis, gap detection, draft generation, arXiv scouting | Python, SQLite, Claude Code |
-| **[CatanLLM](https://github.com/vjrivmon/CatanLLM)** | LLM plays Catan in real-time -- benchmarking small models for strategic decisions | Python, LLMs |
-| **[Probabilidad Descenso](https://github.com/vjrivmon/probabilidad-descenso)** | LaLiga relegation probability with Elo + xG + form memory, Monte Carlo simulation | Python, pandas |
-| **[AidGuide](https://github.com/vjrivmon)** | Robotic guide dog for visually impaired -- 99.6% detection accuracy on 131 classes | ROS2, YOLOv8, Python, OpenCV |
+**Bachelor's thesis (2026) — 10/10**
 
----
+*Retrieval-augmented conversational assistant for knowledge management in a third-sector organization.*
 
-### Tech Stack
+Designed an LLM-based conversational system to support access to organizational knowledge and reduce repetitive queries in a nonprofit context.
+
+**Award:** First prize at Telefónica's national Líderes Digitales Universitarios competition (2024).
+
+<!-- Add a Selected Publications section once the full bibliographic reference and public link have been verified. -->
+<!-- Add the CITYAI-Copiloto / VRAIN-UPV affiliation when the appointment is confirmed and public. -->
+
+## Selected projects
+
+| Project | Description | Status |
+| --- | --- | --- |
+| [APEX](https://github.com/vjrivmon/apex) | Agent-assisted software development framework with persistent context, guided engineering workflows, Socratic guidance and MCP integration. Supports Claude Code, Codex and OpenCode. | Active development |
+| Relevo | Local-first academic workspace for lecture transcription, knowledge management and research workflows. Built with Tauri, Rust, React, TypeScript and Python. | Active development |
+| TeamLens | Academic software project developed in collaboration with researchers at UPV. | In production |
+| [CatanLLM](https://github.com/vjrivmon/CatanLLM) | Experimental environment for studying LLM-based strategic decision-making in Catan. | Research prototype |
+
+<details>
+<summary>Previous engineering projects</summary>
+
+| Project | Description |
+| --- | --- |
+| [Strata-MCP](https://github.com/vjrivmon/strata-mcp) | Experimental MCP server for academic research workflows. |
+| [Osyris-Web](https://github.com/vjrivmon/Osyris-Web) | Web platform supporting the management of a scout organization. |
+| [AidGuide](https://github.com/vjrivmon/aidguide_04) | Assistive robotics project exploring AI-powered guidance for visually impaired users. |
+| [Probabilidad Descenso](https://github.com/vjrivmon/probabilidad-descenso) | Football relegation probability modeling using statistical simulation. |
+
+</details>
+
+## Technical expertise
 
 <div align="center">
 
-**AI / LLM**
+**AI & Research**
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-262626?style=flat-square&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-262626?style=flat-square)
 
-**Full Stack**
+**Software Engineering**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Rust](https://img.shields.io/badge/Rust-262626?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**DevOps / Infra**
+**Infrastructure & Reproducibility**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Robotics**
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
 </div>
 
----
+## Engineering & research principles
 
-### What I'm Looking For
+- **Evidence-driven AI:** compare against meaningful baselines and measure outcomes.
+- **Reproducibility:** document assumptions, configurations, datasets and evaluation protocols.
+- **Local-first software:** prioritize user control, privacy and interoperability when appropriate.
+- **Reliable architecture:** favor maintainable, testable systems over unnecessary complexity.
+- **Technological independence:** avoid unnecessary vendor lock-in and prefer portable solutions.
 
-AI Engineering roles where I can build production systems -- RAG pipelines, LLM applications, intelligent agents. Remote or hybrid. Open to full-time or impactful contract work.
+## Collaboration
 
----
+I'm interested in academic and technical collaborations involving applied AI, intelligent agents, knowledge-based systems and AI-assisted education.
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
+[Explore my repositories](https://github.com/vjrivmon?tab=repositories) · [Connect on LinkedIn](https://linkedin.com/in/vicente-rivas-monferrer)
